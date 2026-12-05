@@ -1,6 +1,6 @@
 # MA Logistics Flow 1.8 · Kế hoạch nâng cấp RC71 → RC72
 
-Ngày lập 05/12/2026. Bản chạy kèm theo là [RC71 Portable](MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip). RC72 là phiên bản dự kiến. Mục tiêu ưu tiên là chốt ca bằng một lần bấm, ghi đúng hai sheet Excel đang sử dụng và giải thích được số mã phát sinh.
+Ngày lập 05/12/2026. Bản chạy kèm theo là RC71 Portable. RC72 là phiên bản dự kiến. Mục tiêu ưu tiên là chốt ca bằng một lần bấm, ghi đúng hai sheet Excel đang sử dụng và giải thích được số mã phát sinh.
 
 ## 1. Điểm xuất phát và ví dụ nghiệm thu
 
@@ -67,3 +67,14 @@ Ngày lập 05/12/2026. Bản chạy kèm theo là [RC71 Portable](MA_Logistics_
 | E · Phát hành | Chạy lại kiểm thử RC71 từ EXE đã đóng gói. Thử thực tế trên Windows có Excel và SAP với hai user trước khi áp dụng ca sản xuất. | Lưu phiên bản mẫu, kết quả từng ca thử, lỗi còn lại và SHA-256 ZIP. Nếu cần quay lui, dùng lại RC71 và bản sao báo cáo trước lần thử. |
 
 **Bàn giao của bản RC72 sau nghiệm thu** gồm ZIP chạy được, ghi chú thay đổi, hướng dẫn một lượt lưu cuối ca và kết quả thử Windows/Excel. Gói hiện tại là mốc RC71 để tái hiện và so sánh. SHA-256 của ZIP RC71 là `4c5d8eebd1bde7225ece705a07f11a3bcc4d119b447e911d6b5467fc46daedac`.
+
+## 7. Tải và mở RC71 trên Windows
+
+Tải cả [phần 001](MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip.001) và [phần 002](MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip.002) bằng nút Download raw file trên GitHub. Đặt cả hai trong cùng thư mục, giữ đúng tên. Mở Command Prompt ở thư mục đó rồi chạy lệnh sau.
+
+```bat
+copy /b MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip.001+MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip.002 MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip
+certutil -hashfile MA_Logistics_Flow_v1.8_RC71_PORTABLE.zip SHA256
+```
+
+Đối chiếu SHA-256 ở mục 6, giải nén ZIP vừa ghép rồi mở MA_Logistics_Flow.exe. Tổng kích thước ZIP là 16.819.214 byte.
